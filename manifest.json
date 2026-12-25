@@ -1,0 +1,8 @@
+{
+  "name": "台美股財報法說與回測報告",
+  "short_name": "台美股回測",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120"
+}
